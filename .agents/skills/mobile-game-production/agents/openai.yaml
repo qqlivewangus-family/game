@@ -1,0 +1,4 @@
+interface:
+  display_name: "手机游戏制作与验收"
+  short_description: "从一段可操控的关键场景开始，组织关卡制作、协作交接和手机验收"
+  default_prompt: "用 $mobile-game-production 为当前手机游戏选一个最容易失败的操作，给出首个可玩版本的范围、验收操作和退回条件。"
