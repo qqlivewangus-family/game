@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1813"><meta name="referrer" content="no-referrer">
+<title>险途逃生 · 离线下载</title><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;background:#0a1812;color:#fff7e4;font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}
+body{min-height:100vh;background:linear-gradient(180deg,#07140c40,#07160f50 10vh,#0a1812 48vh),url('01.webp') center 42%/cover fixed}
+main{width:min(100%,572px);margin:auto;padding:max(18px,env(safe-area-inset-top)) clamp(20px,6vw,38px) max(26px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;font-size:14px;min-height:44px;text-shadow:0 1px 5px #07150f}
+header a{display:flex;gap:8px;align-items:center;color:#fff7e4;min-height:44px}
+header svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.65}
+header span{font-family:Georgia,serif;letter-spacing:.11em}
+h1{margin:clamp(52px,13vh,120px) 0 17px;font-size:0}h1 img{display:block;max-width:82%;width:307px;filter:drop-shadow(0 3px 6px #07150fb3)}
+h2{font:600 23px/1.4 "Songti SC",serif;letter-spacing:.045em;margin-bottom:7px}
+p,li{font-size:15px;color:#dee7d8}p strong{color:#fdd992}
+a{color:#efcf91;text-decoration:none}
+.get{margin:19px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 16px;min-height:54px;background:#efcf91;color:#122217;border-radius:4px;font-weight:650;font-size:17px}
+.get span{font-size:14px;font-weight:500}
+ol{list-style:none;padding:0;margin:0 0 18px;counter-reset:n}
+li{position:relative;counter-increment:n;padding:3px 0 10px 32px}
+li:before{content:counter(n);color:#ffde9c;position:absolute;left:0;top:5px;width:20px;height:20px;font:600 14px/20px Georgia,serif;text-align:center;border:1px solid #bda77173;border-radius:50%}
+b{color:#fff4db}
+aside{padding:16px 0 15px;border-top:1px solid #d8c28752;border-bottom:1px solid #d8c28752}
+aside p,footer p{font-size:14px}aside a,footer a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:44px;font-size:15px;font-weight:550}
+footer{padding-top:11px}footer p{color:#abbdae}
+@media(max-height:680px){h1{margin:32px 0 14px}h1 img{width:210px}h2{font-size:21px}.get{margin:12px 0}li{font-size:14px;padding-bottom:8px}aside{padding:10px 0}}
+</style></head><body><main>
+<header><a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 5-7 7 7 7M6 12h15"/></svg>返回游戏</a><span>v0.11.5</span></header>
+<h1><img src="title.webp" alt="险途逃生"></h1>
+<h2>把四章探险带在身边</h2>
+<p id="advice">使用手机浏览器下载。<strong>不要在微信里直接解压或预览 HTML。</strong></p>
+<a class="get" href="https://github.com/qqlivewangus-family/game/releases/download/v0.11.5/Xiantu.zip">下载四章离线包 <span>36.8 MB　↓</span></a>
+<ol>
+<li>到手机「文件管理」找到 <b>Xiantu.zip</b>，完整解压到一个文件夹。</li>
+<li>用浏览器打开 <b>Start.html</b>，保留旁边的 <b>Data</b> 文件夹。</li>
+<li>点「进入游戏」。如果读不到数据，点「选择离线 ZIP 包」，选刚才下载的原包。</li>
+</ol>
+<aside><p>不方便解压时，可以另存下面的入口。用浏览器打开它，再选配套 ZIP。两份文件都要保留。</p><a href="https://github.com/qqlivewangus-family/game/releases/download/v0.11.5/Start.html">单独保存 Start.html <span>141 KB　↓</span></a></aside>
+<footer><a href="https://github.com/qqlivewangus-family/game/releases/download/v0.11.5/Xiantu.html">电脑浏览器单文件版 <span>47.5 MB　↓</span></a>
+<p>支持 WebGL 2 的新版浏览器可离线运行。成绩保存在当前浏览器，在线和离线进度各自独立。</p></footer>
+</main><script>
+if(/MicroMessenger|wxwork/i.test(navigator.userAgent))document.getElementById('advice').innerHTML='<strong>请点微信右上角「···」，选择「在浏览器打开」</strong>后再下载。只想试玩，点左上角返回游戏即可。'
+</script></body></html>
